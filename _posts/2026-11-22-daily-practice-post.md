@@ -2,9 +2,8 @@
 title: Daily Practice Post
 date: 2026-11-22 18:32 -0500
 categories: [BLOG_POST, TEST_POST]
-tag:[random,blog]
+tag: [random,blog]
 ---
-
 
 # Nothing new today
 
