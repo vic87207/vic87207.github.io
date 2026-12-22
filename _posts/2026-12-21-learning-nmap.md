@@ -1,8 +1,8 @@
 ---
 title: learning nmap
 date: 2026-12-21 21:39 -0500
-categories:[LAPTOP]
-tags:[cyber,nmap]
+categories: [BLOG_POST, LAPTOP]
+tags: [cyber, nmap]
 ---
 
 # I am on my laptop today. 
