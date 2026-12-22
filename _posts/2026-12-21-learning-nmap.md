@@ -1,12 +1,11 @@
 ---
-layout: post
 title: learning nmap
 date: 2026-12-21 21:39 -0500
 categories:[LAPTOP]
 tags:[cyber,nmap]
 ---
 
-I am on my laptop today. 
+# I am on my laptop today. 
 
 It's cool that there's jekyll compose here but it's not populating tags and catagories so I probably have to look into that.
 
